@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-11-29T15:08:20.922749Z",
+  "generated_at": "2026-11-30T18:28:37.819824Z",
   "source_status": {
     "user_repositories": {
       "status": "ok",
       "record_count": 6,
-      "checked_at": "2026-11-29T15:08:20.922749Z",
-      "last_successful_at": "2026-11-29T15:08:20.922749Z",
+      "checked_at": "2026-11-30T18:28:37.819824Z",
+      "last_successful_at": "2026-11-30T18:28:37.819824Z",
       "retained": false
     },
     "organization_repositories": {
       "status": "ok",
       "record_count": 53,
-      "checked_at": "2026-11-29T15:08:20.922749Z",
-      "last_successful_at": "2026-11-29T15:08:20.922749Z",
+      "checked_at": "2026-11-30T18:28:37.819824Z",
+      "last_successful_at": "2026-11-30T18:28:37.819824Z",
       "retained": false
     },
     "contributions": {
       "status": "ok",
       "record_count": 100,
-      "checked_at": "2026-11-29T15:08:20.922749Z",
-      "last_successful_at": "2026-11-29T15:08:20.922749Z",
+      "checked_at": "2026-11-30T18:28:37.819824Z",
+      "last_successful_at": "2026-11-30T18:28:37.819824Z",
       "retained": false
     },
     "user_profile": {
       "status": "ok",
       "record_count": 1,
-      "checked_at": "2026-11-29T15:08:20.922749Z",
-      "last_successful_at": "2026-11-29T15:08:20.922749Z",
+      "checked_at": "2026-11-30T18:28:37.819824Z",
+      "last_successful_at": "2026-11-30T18:28:37.819824Z",
       "retained": false
     }
   },
