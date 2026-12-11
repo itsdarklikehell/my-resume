@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-10T21:59:51.082726Z",
+  "generated_at": "2026-12-11T22:55:39.415999Z",
   "source_status": {
     "user_repositories": {
       "status": "ok",
       "record_count": 6,
-      "checked_at": "2026-12-10T21:59:51.082726Z",
-      "last_successful_at": "2026-12-10T21:59:51.082726Z",
+      "checked_at": "2026-12-11T22:55:39.415999Z",
+      "last_successful_at": "2026-12-11T22:55:39.415999Z",
       "retained": false
     },
     "organization_repositories": {
       "status": "ok",
       "record_count": 53,
-      "checked_at": "2026-12-10T21:59:51.082726Z",
-      "last_successful_at": "2026-12-10T21:59:51.082726Z",
+      "checked_at": "2026-12-11T22:55:39.415999Z",
+      "last_successful_at": "2026-12-11T22:55:39.415999Z",
       "retained": false
     },
     "contributions": {
       "status": "ok",
       "record_count": 100,
-      "checked_at": "2026-12-10T21:59:51.082726Z",
-      "last_successful_at": "2026-12-10T21:59:51.082726Z",
+      "checked_at": "2026-12-11T22:55:39.415999Z",
+      "last_successful_at": "2026-12-11T22:55:39.415999Z",
       "retained": false
     },
     "user_profile": {
       "status": "ok",
       "record_count": 1,
-      "checked_at": "2026-12-10T21:59:51.082726Z",
-      "last_successful_at": "2026-12-10T21:59:51.082726Z",
+      "checked_at": "2026-12-11T22:55:39.415999Z",
+      "last_successful_at": "2026-12-11T22:55:39.415999Z",
       "retained": false
     }
   },
@@ -99,9 +99,9 @@
     {
       "name": "apprise-notify",
       "language": "Python",
-      "stars": 3,
+      "stars": 4,
       "description": "An plugin for pwnagotchi that uses apprise to send notifications.",
-      "updated_at": "2026-10-18T06:01:52Z",
+      "updated_at": "2026-12-11T11:59:12Z",
       "url": "https://github.com/itsdarklikehell-interactive/apprise-notify",
       "topics": []
     },
@@ -1240,7 +1240,7 @@
   },
   "stats": {
     "total_repos": 59,
-    "total_stars": 288,
+    "total_stars": 289,
     "languages": 6
   }
 }
