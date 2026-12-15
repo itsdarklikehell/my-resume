@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-13T20:58:18.015868Z",
+  "generated_at": "2026-12-15T00:40:06.166402Z",
   "source_status": {
     "user_repositories": {
       "status": "ok",
       "record_count": 6,
-      "checked_at": "2026-12-13T20:58:18.015868Z",
-      "last_successful_at": "2026-12-13T20:58:18.015868Z",
+      "checked_at": "2026-12-15T00:40:06.166402Z",
+      "last_successful_at": "2026-12-15T00:40:06.166402Z",
       "retained": false
     },
     "organization_repositories": {
       "status": "ok",
       "record_count": 53,
-      "checked_at": "2026-12-13T20:58:18.015868Z",
-      "last_successful_at": "2026-12-13T20:58:18.015868Z",
+      "checked_at": "2026-12-15T00:40:06.166402Z",
+      "last_successful_at": "2026-12-15T00:40:06.166402Z",
       "retained": false
     },
     "contributions": {
       "status": "ok",
       "record_count": 100,
-      "checked_at": "2026-12-13T20:58:18.015868Z",
-      "last_successful_at": "2026-12-13T20:58:18.015868Z",
+      "checked_at": "2026-12-15T00:40:06.166402Z",
+      "last_successful_at": "2026-12-15T00:40:06.166402Z",
       "retained": false
     },
     "user_profile": {
       "status": "ok",
       "record_count": 1,
-      "checked_at": "2026-12-13T20:58:18.015868Z",
-      "last_successful_at": "2026-12-13T20:58:18.015868Z",
+      "checked_at": "2026-12-15T00:40:06.166402Z",
+      "last_successful_at": "2026-12-15T00:40:06.166402Z",
       "retained": false
     }
   },
@@ -44,9 +44,9 @@
     {
       "name": "pwnagotchi-plugins",
       "language": "Python",
-      "stars": 234,
+      "stars": 231,
       "description": "Collectie van Pwnagotchi-plugins voor Wi-Fi auditing en pentesting op Raspberry Pi.",
-      "updated_at": "2026-11-21T18:54:55Z",
+      "updated_at": "2026-12-14T09:22:36Z",
       "url": "https://github.com/itsdarklikehell-interactive/pwnagotchi-plugins",
       "topics": [
         "pwnagotchi",
@@ -67,9 +67,9 @@
     {
       "name": "pwnagotchi-control-center",
       "language": "Shell",
-      "stars": 13,
+      "stars": 12,
       "description": "A (remote) control center for pwnagotchi... (think: locally: Flashing a pwnagotchi zip or image to an sd or mmc and add custom config.toml and plugins to it / Creating a flashable backup of an allready made pwnagotchi sd or mmc card / Setting up a bluetooth pan and adding it to a custom config.toml / Connecting to a running pwnagotchi)",
-      "updated_at": "2026-10-18T06:08:27Z",
+      "updated_at": "2026-12-14T09:23:28Z",
       "url": "https://github.com/itsdarklikehell-interactive/pwnagotchi-control-center",
       "topics": [
         "pwnagotchi",
@@ -88,20 +88,11 @@
       "topics": []
     },
     {
-      "name": "pwnsorter",
-      "language": "Python",
-      "stars": 4,
-      "description": "A python plugin for pwnagotchi to sort cracked access points and their passwords.",
-      "updated_at": "2026-10-27T14:13:59Z",
-      "url": "https://github.com/itsdarklikehell-interactive/pwnsorter",
-      "topics": []
-    },
-    {
       "name": "apprise-notify",
       "language": "Python",
-      "stars": 4,
+      "stars": 3,
       "description": "An plugin for pwnagotchi that uses apprise to send notifications.",
-      "updated_at": "2026-12-11T11:59:12Z",
+      "updated_at": "2026-12-14T09:22:36Z",
       "url": "https://github.com/itsdarklikehell-interactive/apprise-notify",
       "topics": []
     },
@@ -112,6 +103,15 @@
       "description": "Download and extract No-Intro full romsets in proper directories on RetroPie.",
       "updated_at": "2026-11-27T05:14:15Z",
       "url": "https://github.com/itsdarklikehell-interactive/RetroPie-Nointro-Full-Romsets",
+      "topics": []
+    },
+    {
+      "name": "pwnsorter",
+      "language": "Python",
+      "stars": 2,
+      "description": "A python plugin for pwnagotchi to sort cracked access points and their passwords.",
+      "updated_at": "2026-12-14T09:21:57Z",
+      "url": "https://github.com/itsdarklikehell-interactive/pwnsorter",
       "topics": []
     },
     {
@@ -1240,7 +1240,7 @@
   },
   "stats": {
     "total_repos": 59,
-    "total_stars": 289,
+    "total_stars": 282,
     "languages": 6
   }
 }
